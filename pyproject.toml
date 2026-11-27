@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "india-business-doc-templates"
+version = "0.1.0"
+description = "Fill-in business document templates for Indian interior and contracting firms (quotation acceptance, change order, work order, handover certificate, payment reminder, EOT notice, NDA) with a tiny render engine."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Hexaspace" }]
+keywords = ["templates", "contracts", "documents", "india", "interior design", "construction", "work order", "handover"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Developers",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/doc_templates"]
